@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Aluno</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Cadastrar Aluno</h1>
+
+    <form action="inserir.php" method="POST">
+        <label>Nome:</label>
+        <input type="text" name="nome" required>
+
+        <label>E-mail:</label>
+        <input type="email" name="email" required>
+
+        <label>Idade:</label>
+        <input type="number" name="idade" min="1" required>
+
+        <button type="submit">Cadastrar</button>
+        <a href="index.php">Voltar</a>
+    </form>
+
+</body>
+</html>
